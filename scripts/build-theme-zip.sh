@@ -2,7 +2,7 @@
 set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
-SOURCE_DIR="$ROOT_DIR/ServicesTheme(YourColor)"
+SOURCE_DIR="$ROOT_DIR/ServicesTheme"
 BUILD_DIR="$ROOT_DIR/.build/kayan-theme"
 DIST_DIR="$ROOT_DIR/dist"
 ZIP_NAME="kayan-theme-2027.zip"

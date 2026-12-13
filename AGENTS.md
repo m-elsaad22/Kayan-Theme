@@ -4,7 +4,7 @@
 
 ### Repository layout
 
-- Theme source: `ServicesTheme(YourColor)/`
+- Theme source: `ServicesTheme/`
 - Release ZIP: `bash scripts/build-theme-zip.sh` → `dist/kayan-theme-2027.zip`
 - Post-deploy activation (on server): `scripts/kayan-release-activate.sh` from WordPress root
 
@@ -13,8 +13,8 @@
 ```bash
 curl -sL -H 'Cache-Control: no-cache' "https://www.rukn-eltatawer.com/" -o /tmp/prod.html
 curl -sL "https://www.rukn-eltatawer.com/wp-content/themes/kayan-theme/style.css" | rg '^Version:'
-php ServicesTheme\(YourColor\)/docs/validation-scripts/analyze-head-seo.php /tmp/prod.html
-php ServicesTheme\(YourColor\)/docs/validation-scripts/audit-production-lockdown.php /tmp/prod.html
+php ServicesTheme/docs/validation-scripts/analyze-head-seo.php /tmp/prod.html
+php ServicesTheme/docs/validation-scripts/audit-production-lockdown.php /tmp/prod.html
 npx lighthouse https://www.rukn-eltatawer.com/ --chrome-flags="--headless=new --no-sandbox --disable-gpu --disable-dev-shm-usage" --only-categories=performance
 ```
 
